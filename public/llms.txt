@@ -1,0 +1,76 @@
+# ORD Studio — llms.txt
+# https://ord.studio
+# Last updated: 2026-05-20
+
+## What is ORD Studio?
+
+ORD Studio is a web design and digital operations studio founded by Andrei Costașco, based in Chișinău, Moldova. We design and build websites, automation systems, and digital operating foundations for founders and small businesses.
+
+We work with businesses that are running on scattered tools, manual follow-up, and websites that no longer reflect how they actually operate. Our work replaces that with structured, connected systems that reduce manual overhead and support business growth.
+
+## Who we work with
+
+Our clients are founders and small business owners — typically early-stage or scaling — who have outgrown manual processes but are not ready for a full in-house team. We take on the design, build, and ongoing maintenance so they don't have to.
+
+## Services
+
+### Setup — We build the foundation
+Website structure, key pages, workflows, client intake systems, CRM integrations, and automation setup. Tailored to how the business actually operates, not based on a template. Includes a strategy session and 30 days of post-launch support.
+
+### Monthly Support — Your systems, maintained
+Ongoing improvements, updates, and maintenance for existing websites and digital systems. Includes content and page updates, automation monitoring, performance reviews, system optimizations, and priority response. Monthly review call included.
+
+### Ops Retainer — A long-term operations partner
+For founders who need more than a website. Covers strategic digital operations, automation and workflow management, system architecture reviews, and dedicated execution. Onboarding audit included.
+
+## What we build
+
+- Custom websites built around how the business operates
+- Client intake and lead capture systems
+- Email and follow-up automation
+- CRM and tool integrations
+- Booking and scheduling systems
+- Ongoing operational support
+
+## How we work
+
+Every engagement starts with a free 30-minute audit call. We look at the current tools, website, workflows, and bottlenecks. We then recommend the right scope and next step — not the biggest one, the right one. There is no commitment required from the audit call.
+
+We do not hand off after launch. We stay involved as the business changes and the systems need to evolve with it.
+
+## Why ORD Studio
+
+- You work directly with the founder — no account managers, no briefing layers
+- We diagnose before we build — the audit call is not a sales call
+- We stay involved after launch — not a handoff studio
+- We optimize for operations, not optics — systems built for how things actually work
+
+## Founder
+
+Andrei Costașco is the founder and lead developer at ORD Studio. He is the direct point of contact on every project, from audit call through build and ongoing support. Based in Chișinău, Moldova.
+
+LinkedIn: https://www.linkedin.com/in/andrei-costasco
+GitHub: https://github.com/andreicostascodev
+
+## Client work
+
+- Detangler London (detangler.co.uk) — UK-based business. ORD Studio handled the creative, technical, and operational side. Result: premium website, organized online presence, solid digital foundation.
+
+## Contact
+
+- Email: hello@ord.studio
+- Book a free call: https://cal.com/ordstudio
+- Website: https://ord.studio
+
+## Location
+
+Based in Chișinău, Moldova. Working remotely with clients across Europe and worldwide.
+
+## Key facts
+
+- Service type: Web design, web development, business automation, digital operations
+- Engagement model: Project-based setup + optional ongoing support or retainer
+- Pricing: Custom — scoped after a free audit call
+- Technology: Next.js, Tailwind CSS, React, various automation and CRM platforms
+- Client type: Founders, small businesses, early-stage and scaling companies
+- Approach: Audit first, structure second, build third, support ongoing
